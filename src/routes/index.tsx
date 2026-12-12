@@ -162,8 +162,9 @@ function Home() {
           not get a title. The point is that the school credits the weeks.
         </p>
         <p>
-          The school does not arrange the placements. At least mine does not. The weeks are still
-          required. So I asked the companies myself.
+          My gymnasium is responsible for arranging APL, but in practice it only "recommends" that
+          I fix it myself — even though that is not actually possible. The weeks are still
+          required, so I asked the companies on my own.
         </p>
       </section>
 
