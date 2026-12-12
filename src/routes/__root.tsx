@@ -14,7 +14,7 @@ export const Route = createRootRoute({
         name: "description",
         content: "I sent 170 emails looking for APL. Almost nobody said yes.",
       },
-      { name: "theme-color", content: "#faf9f5" },
+      { name: "theme-color", content: "#0a0a09" },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
