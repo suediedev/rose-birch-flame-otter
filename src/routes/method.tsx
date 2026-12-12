@@ -4,7 +4,7 @@ import { NextChapter } from "@/components/next-chapter";
 export const Route = createFileRoute("/method")({
   head: () => ({
     meta: [
-      { title: "The experiment — apl.libhax.tech" },
+      { title: "The method — apl.libhax.tech" },
       {
         name: "description",
         content: "Two hours on one email. Then 100 the first day and 70 the next. 170 total.",
@@ -19,23 +19,24 @@ function Method() {
     <article className="chapter">
       <p className="kicker">02 — Method</p>
       <h1 className="statement">
-        <span className="statement-sans">The experiment.</span>
-        <span className="statement-serif"> I did not have a list. I had an afternoon.</span>
+        <span className="statement-sans">The approach.</span>
+        <span className="statement-serif">
+          {" "}
+          No list existed, so I built one in an afternoon.
+        </span>
       </h1>
 
       <p>
-        Two hours went into one email. Where I am in school, without the life story. The projects I
-        actually build. Enough that a person could tell I was serious, and short enough that they
-        might finish it.
+        I spent about two hours on a single email: where I am in school, the projects I actually
+        build, and enough detail to show I was serious without being too long to read.
       </p>
       <p>
-        After that I collected addresses. Company sites, contact pages, the usual inboxes. I scraped
-        them. Then I used AI tools to deduplicate, and to throw out the ones that were the same
-        company twice.
+        Then I collected addresses — company sites, contact pages, the usual inboxes — and scraped
+        them. I used AI tools to deduplicate and drop companies that appeared twice.
       </p>
       <p>
-        The email itself was a plain professional template. I sent it from my school address, not a
-        private one. I wanted it to look like what it was.
+        The email itself was a plain, professional template. I sent it from my school address rather
+        than a personal one, so it read as what it was.
       </p>
 
       <ul className="days">
@@ -54,11 +55,11 @@ function Method() {
       </ul>
 
       <p>
-        I was asking about 2028. Spring, autumn, or both. About fifteen weeks across the last two
-        years of school. The weeks can be split. I said that. I also asked them to point me to
-        someone else if I had written the wrong desk.
+        I asked about 2028 — spring, autumn, or both — roughly fifteen weeks across the last two
+        years, which can be split. I said so, and asked each company to point me elsewhere if I'd
+        written the wrong person.
       </p>
-      <p>Most desks did not answer. The next page is every company that did.</p>
+      <p>Most didn't answer. The next page is every company that did.</p>
 
       <NextChapter to="/data">Next — The replies</NextChapter>
     </article>

@@ -1,8 +1,7 @@
 import { a as require_jsx_runtime } from "../_libs/@radix-ui/react-collection+[...].mjs";
 import { t as NextChapter } from "./next-chapter-s29g1hU1.mjs";
-import { t as Badge } from "./badge-CS_CRWTj.mjs";
-import { i as repliesById, t as CATEGORY_LABEL } from "./replies-Dxy_FW4B.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/autopsy-DFfTAzmI.js
+import { n as CATEGORY_LABEL, o as repliesById, t as Badge } from "./replies-DVxyiEhZ.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/autopsy-B4l-uQUC.js
 var import_jsx_runtime = require_jsx_runtime();
 var INBOX = repliesById([
 	"obenet",
@@ -20,12 +19,21 @@ function Autopsy() {
 				className: "kicker",
 				children: "04 — Autopsy"
 			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", { children: "Why this happens." }),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h1", {
+				className: "statement",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+					className: "statement-sans",
+					children: "Why this happens."
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+					className: "statement-serif",
+					children: [" ", "The school assumes placements exist. The companies assume the school arranged them."]
+				})]
+			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 				className: "lede",
-				children: "The school assumes the placements exist. The companies assume the school already arranged it. Nobody is holding the list."
+				children: "The companies assume the school already arranged it. Nobody is holding the list."
 			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "There is no shared calendar. There is no broker. There is no public page that says we can take one student in autumn 2028." }),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "There is no shared calendar, no broker, and no public page that says we can take one student in autumn 2028." }),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "If you start early, you get “too early.” If you wait, you get “already full.” I started early. I got both." }),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 				className: "split",
@@ -64,7 +72,7 @@ function Autopsy() {
 					})
 				] })]
 			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "The rule says the weeks will happen, and that the school finds the place. The inbox says the place is too soon, or already taken, or not a thing they do. There is no shared place where those two sentences meet." }),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "The rule says the weeks happen and the school finds the place. The inbox says the place is too soon, already taken, or not something they do. Nothing connects the two." }),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(NextChapter, {
 				to: "/the-fix",
 				children: "Next — What would fix it"

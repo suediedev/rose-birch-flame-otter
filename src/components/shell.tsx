@@ -1,23 +1,26 @@
-import { useEffect, type ReactNode } from "react";
+import { type ReactNode } from "react";
+import { Link } from "@tanstack/react-router";
 
 export function Shell({ children }: { children: ReactNode }) {
-  useEffect(() => {
-    const onScroll = () => {
-      document.documentElement.style.setProperty(
-        "--scroll-y",
-        String(window.scrollY)
-      );
-    };
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
-
   return (
-    <div className="parallax-world">
-      <div className="parallax-layer parallax-stars" aria-hidden />
-      <div className="parallax-layer parallax-glow" aria-hidden />
-      <div className="parallax-content">{children}</div>
+    <div className="site">
+      <header className="site-header">
+        <div className="site-header-inner">
+          <Link to="/" className="site-name">
+            apl.libhax.tech
+          </Link>
+          <span className="site-org">Catdrout Technologies AB</span>
+        </div>
+      </header>
+
+      <main className="site-main">{children}</main>
+
+      <footer className="site-footer">
+        <div className="site-footer-inner">
+          <span>apl.libhax.tech</span>
+          <span>Catdrout Technologies AB</span>
+        </div>
+      </footer>
     </div>
   );
 }

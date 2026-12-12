@@ -9,7 +9,8 @@ export const Route = createFileRoute("/autopsy")({
       { title: "Why this happens — apl.libhax.tech" },
       {
         name: "description",
-        content: "The school assumes the placements exist. The companies assume the school arranged it. Nobody is holding the list.",
+        content:
+          "The school assumes the placements exist. The companies assume the school arranged it. Nobody is holding the list.",
       },
     ],
   }),
@@ -31,16 +32,22 @@ function Autopsy() {
       <p className="kicker">04 — Autopsy</p>
       <h1 className="statement">
         <span className="statement-sans">Why this happens.</span>
-        <span className="statement-serif"> The school assumes the placements exist.</span>
+        <span className="statement-serif">
+          {" "}
+          The school assumes placements exist. The companies assume the school arranged them.
+        </span>
       </h1>
       <p className="lede">
         The companies assume the school already arranged it. Nobody is holding the list.
       </p>
 
-      <p>There is no shared calendar. There is no broker. There is no public page that says we can take one student in autumn 2028.</p>
       <p>
-        If you start early, you get “too early.” If you wait, you get “already full.” I started
-        early. I got both.
+        There is no shared calendar, no broker, and no public page that says we can take one student
+        in autumn 2028.
+      </p>
+      <p>
+        If you start early, you get “too early.” If you wait, you get “already full.” I started early.
+        I got both.
       </p>
 
       <div className="split">
@@ -84,9 +91,8 @@ function Autopsy() {
       </div>
 
       <p>
-        The rule says the weeks will happen, and that the school finds the place. The inbox says
-        the place is too soon, or already taken, or not a thing they do. There is no shared place
-        where those two sentences meet.
+        The rule says the weeks happen and the school finds the place. The inbox says the place is too
+        soon, already taken, or not something they do. Nothing connects the two.
       </p>
 
       <NextChapter to="/the-fix">Next — What would fix it</NextChapter>

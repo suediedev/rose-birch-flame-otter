@@ -1,9 +1,9 @@
 import { i as __toESM, n as __exportAll } from "../_runtime.mjs";
 import { a as require_jsx_runtime, o as require_react } from "../_libs/@radix-ui/react-collection+[...].mjs";
-import { _ as lazyRouteComponent, b as Link, d as Scripts, f as HeadContent, g as Outlet, h as createRouter, p as useRouterState, v as createFileRoute, x as useRouter, y as createRootRoute } from "../_libs/@tanstack/react-router+[...].mjs";
+import { _ as createFileRoute, b as useRouter, d as Scripts, f as HeadContent, g as lazyRouteComponent, h as Outlet, m as createRouter, v as createRootRoute, y as Link } from "../_libs/@tanstack/react-router+[...].mjs";
 import { a as union, i as string, n as number, r as object, t as literal } from "../_libs/zod.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-DwCLfUDD.js
-var router_DwCLfUDD_exports = /* @__PURE__ */ __exportAll({ getRouter: () => getRouter });
+//#region node_modules/.nitro/vite/services/ssr/assets/router-bvhM5vL8.js
+var router_bvhM5vL8_exports = /* @__PURE__ */ __exportAll({ getRouter: () => getRouter });
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var FALLBACK_MESSAGE = "An unexpected error occurred. Try reloading the page.";
@@ -314,123 +314,39 @@ function PreviewHostBridge() {
 	}, [router]);
 	return null;
 }
-var CHAPTERS = [
-	{
-		n: 1,
-		to: "/",
-		index: "01",
-		name: "Start"
-	},
-	{
-		n: 2,
-		to: "/method",
-		index: "02",
-		name: "Method"
-	},
-	{
-		n: 3,
-		to: "/data",
-		index: "03",
-		name: "Replies"
-	},
-	{
-		n: 4,
-		to: "/autopsy",
-		index: "04",
-		name: "Autopsy"
-	},
-	{
-		n: 5,
-		to: "/the-fix",
-		index: "05",
-		name: "The fix"
-	}
-];
-function chapterFromPath(path) {
-	if (path.startsWith("/method")) return 2;
-	if (path.startsWith("/data")) return 3;
-	if (path.startsWith("/autopsy")) return 4;
-	if (path.startsWith("/the-fix")) return 5;
-	return 1;
-}
 function Shell({ children }) {
-	const pathname = useRouterState({ select: (state) => state.location.pathname });
-	const chapter = chapterFromPath(pathname);
-	const wide = pathname.startsWith("/data");
-	(0, import_react.useEffect)(() => {
-		window.scrollTo(0, 0);
-	}, [pathname]);
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 		className: "site",
 		children: [
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("header", {
-				className: "mast",
+				className: "site-header",
 				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "mast-inner",
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "apl.libhax.tech" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Catdrout Technologies AB" })]
-				})
-			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("nav", {
-				className: "chapters",
-				"aria-label": "Chapters",
-				children: CHAPTERS.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Link, {
-					to: item.to,
-					className: "chapter-link",
-					"data-active": chapter === item.n ? "true" : "false",
-					"aria-current": chapter === item.n ? "page" : void 0,
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-						className: "chapter-index",
-						children: item.index
+					className: "site-header-inner",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Link, {
+						to: "/",
+						className: "site-name",
+						children: "apl.libhax.tech"
 					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-						className: "chapter-name",
-						children: item.name
+						className: "site-org",
+						children: "Catdrout Technologies AB"
 					})]
-				}, item.to))
-			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-				className: "progress",
-				role: "progressbar",
-				"aria-valuemin": 1,
-				"aria-valuemax": 5,
-				"aria-valuenow": chapter,
-				"aria-label": `Chapter ${chapter} of 5`,
-				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-					className: "progress-fill",
-					style: { width: `${chapter / 5 * 100}%` }
 				})
 			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-				className: "desk",
-				"data-chapter": chapter,
-				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: wide ? "sheet-frame is-wide" : "sheet-frame",
-					children: [
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-							className: "sheet-back far",
-							"aria-hidden": "true"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-							className: "sheet-back near",
-							"aria-hidden": "true"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("main", {
-							className: "sheet",
-							children
-						}, pathname)
-					]
-				})
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("main", {
+				className: "site-main",
+				children
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("footer", {
-				className: "colophon",
+				className: "site-footer",
 				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "colophon-inner",
+					className: "site-footer-inner",
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "apl.libhax.tech" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Catdrout Technologies AB" })]
 				})
 			})
 		]
 	});
 }
-var styles_default = "/assets/styles-CZH8mv8C.css";
+var styles_default = "/assets/styles-CzWJbVDT.css";
 var Route$5 = createRootRoute({
 	head: () => ({
 		meta: [
@@ -446,7 +362,7 @@ var Route$5 = createRootRoute({
 			},
 			{
 				name: "theme-color",
-				content: "#f3efe7"
+				content: "#0d0f0e"
 			}
 		],
 		links: [
@@ -466,7 +382,7 @@ var Route$5 = createRootRoute({
 			},
 			{
 				rel: "stylesheet",
-				href: "https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,560;0,8..60,650;1,8..60,560&display=swap"
+				href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap"
 			},
 			{
 				rel: "stylesheet",
@@ -495,15 +411,22 @@ function Root() {
 		] })]
 	});
 }
-var $$splitComponentImporter$4 = () => import("./routes-PHEOXVSt.mjs");
+var $$splitComponentImporter$4 = () => import("./routes-D9dhuYDR.mjs");
 var Route$4 = createFileRoute("/")({
-	head: () => ({ meta: [{ title: "The internship that isn't really an internship — apl.libhax.tech" }, {
-		name: "description",
-		content: "I sent 170 emails looking for APL. Almost nobody said yes."
-	}] }),
+	head: () => ({ meta: [
+		{ title: "Finding an APL placement — apl.libhax.tech" },
+		{
+			name: "description",
+			content: "I sent 170 emails looking for APL. Almost nobody said yes."
+		},
+		{
+			name: "theme-color",
+			content: "#0d0f0e"
+		}
+	] }),
 	component: lazyRouteComponent($$splitComponentImporter$4, "component")
 });
-var $$splitComponentImporter$3 = () => import("./autopsy-DFfTAzmI.mjs");
+var $$splitComponentImporter$3 = () => import("./autopsy-B4l-uQUC.mjs");
 var Route$3 = createFileRoute("/autopsy")({
 	head: () => ({ meta: [{ title: "Why this happens — apl.libhax.tech" }, {
 		name: "description",
@@ -511,7 +434,7 @@ var Route$3 = createFileRoute("/autopsy")({
 	}] }),
 	component: lazyRouteComponent($$splitComponentImporter$3, "component")
 });
-var $$splitComponentImporter$2 = () => import("./data-DqqXJMaq.mjs");
+var $$splitComponentImporter$2 = () => import("./data-Duyk0m-y.mjs");
 var Route$2 = createFileRoute("/data")({
 	head: () => ({ meta: [{ title: "The replies — apl.libhax.tech" }, {
 		name: "description",
@@ -519,15 +442,15 @@ var Route$2 = createFileRoute("/data")({
 	}] }),
 	component: lazyRouteComponent($$splitComponentImporter$2, "component")
 });
-var $$splitComponentImporter$1 = () => import("./method-C1czaM1D.mjs");
+var $$splitComponentImporter$1 = () => import("./method-1SNvgbgj.mjs");
 var Route$1 = createFileRoute("/method")({
-	head: () => ({ meta: [{ title: "The experiment — apl.libhax.tech" }, {
+	head: () => ({ meta: [{ title: "The method — apl.libhax.tech" }, {
 		name: "description",
 		content: "Two hours on one email. Then 100 the first day and 70 the next. 170 total."
 	}] }),
 	component: lazyRouteComponent($$splitComponentImporter$1, "component")
 });
-var $$splitComponentImporter = () => import("./the-fix-J74Dz95G.mjs");
+var $$splitComponentImporter = () => import("./the-fix-CAT8FZM1.mjs");
 var Route = createFileRoute("/the-fix")({
 	head: () => ({ meta: [{ title: "What would fix it — apl.libhax.tech" }, {
 		name: "description",
@@ -571,4 +494,4 @@ function getRouter() {
 	});
 }
 //#endregion
-export { getRouter, router_DwCLfUDD_exports as t };
+export { getRouter, router_bvhM5vL8_exports as t };

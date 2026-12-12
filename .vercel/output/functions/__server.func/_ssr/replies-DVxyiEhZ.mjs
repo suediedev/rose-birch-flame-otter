@@ -1,4 +1,27 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/replies-Dxy_FW4B.js
+import { a as require_jsx_runtime } from "../_libs/@radix-ui/react-collection+[...].mjs";
+import { n as clsx, t as cva } from "../_libs/class-variance-authority+clsx.mjs";
+import { t as twMerge } from "../_libs/tailwind-merge.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/replies-DVxyiEhZ.js
+var import_jsx_runtime = require_jsx_runtime();
+function cn(...inputs) {
+	return twMerge(clsx(inputs));
+}
+var badgeVariants = cva("badge", {
+	variants: { variant: {
+		"hard-no": "badge-hard-no",
+		"too-early": "badge-too-early",
+		referral: "badge-referral",
+		bounced: "badge-bounced",
+		open: "badge-open"
+	} },
+	defaultVariants: { variant: "open" }
+});
+function Badge({ className, variant, ...props }) {
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+		className: cn(badgeVariants({ variant }), className),
+		...props
+	});
+}
 var CATEGORY_LABEL = {
 	"hard-no": "Hard no",
 	"too-early": "Too early",
@@ -244,4 +267,4 @@ function repliesById(ids) {
 	});
 }
 //#endregion
-export { repliesById as i, counts as n, replies as r, CATEGORY_LABEL as t };
+export { replies as a, counts as i, CATEGORY_LABEL as n, repliesById as o, cn as r, Badge as t };

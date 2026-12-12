@@ -16,7 +16,8 @@ export const Route = createFileRoute("/data")({
       { title: "The replies — apl.libhax.tech" },
       {
         name: "description",
-        content: "Every company that wrote back, quoted. Hard nos, too early, referrals, bounces, and the ones still open.",
+        content:
+          "Every company that wrote back, quoted. Hard nos, too early, referrals, bounces, and the ones still open.",
       },
     ],
   }),
@@ -59,9 +60,9 @@ function DataPage() {
         rest of the {counts.sent} never answered.
       </p>
       <p>
-        Some sent a ticket robot first and a person later. I kept one card per company, and I used
-        the reply that actually said something. Where a reply named a town, I cut the town and left
-        […]. The Swedish is theirs. The English under it is mine.
+        Some replied with an automated ticket before a person wrote back. I kept one card per company
+        and quoted the reply that actually said something. Where a quote named a town, I removed it
+        and left […]. The Swedish is theirs; the English beneath is my translation.
       </p>
 
       <Tabs value={filter} onValueChange={(value) => setFilter(value as "all" | Category)}>
