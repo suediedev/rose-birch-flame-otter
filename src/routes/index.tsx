@@ -1,5 +1,5 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { createFileRoute } from "@tanstack/react-router";
+import { useState } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import {
@@ -14,13 +14,13 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       {
-        title: "The internship that isn't really an internship — apl.libhax.tech",
+        title: "Finding an APL placement — apl.libhax.tech",
       },
       {
         name: "description",
         content: "I sent 170 emails looking for APL. Almost nobody said yes.",
       },
-      { name: "theme-color", content: "#0a0a09" },
+      { name: "theme-color", content: "#0d0f0e" },
     ],
   }),
   component: Home,
@@ -60,73 +60,22 @@ const INBOX = repliesById([
   "stokab",
 ]);
 
-const DOORS = [
-  { id: "obenet", company: "Obenet", when: "Write 3–6 months before." },
-  { id: "forsvarsmakten", company: "Försvarsmakten", when: "Write closer, or watch the jobs page." },
-  { id: "netilo", company: "Netilo", when: "Write again nearer 2028." },
-  { id: "vmar", company: "VMAR IT", when: "Write when it gets closer." },
-  { id: "springflod", company: "Springflod", when: "End of 2027." },
-];
-
-const SECTIONS = [
-  { id: "start", label: "01" },
-  { id: "method", label: "02" },
-  { id: "replies", label: "03" },
-  { id: "autopsy", label: "04" },
-  { id: "fix", label: "05" },
-];
-
 function Home() {
   const [filter, setFilter] = useState<"all" | Category>("all");
-  const [active, setActive] = useState("start");
   const visible =
     filter === "all" ? replies : replies.filter((r) => r.category === filter);
 
-  useEffect(() => {
-    const obs = new IntersectionObserver(
-      (entries) => {
-        for (const e of entries) {
-          if (e.isIntersecting) setActive(e.target.id);
-        }
-      },
-      { rootMargin: "-40% 0px -40% 0px" }
-    );
-    SECTIONS.forEach((s) => {
-      const el = document.getElementById(s.id);
-      if (el) obs.observe(el);
-    });
-    return () => obs.disconnect();
-  }, []);
-
   return (
     <>
-      {/* sticky side rail */}
-      <nav className="side-rail" aria-label="Sections">
-        {SECTIONS.map((s) => (
-          <a
-            key={s.id}
-            href={`#${s.id}`}
-            className="rail-dot"
-            data-active={active === s.id ? "true" : "false"}
-            title={s.label}
-            aria-label={s.label}
-          />
-        ))}
-      </nav>
-
-      <header className="mast">
-        <div className="mast-inner">
-          <span>apl.libhax.tech</span>
-          <span>Catdrout Technologies AB</span>
-        </div>
-      </header>
-
       {/* ── 01 START ── */}
       <section id="start" className="section">
         <p className="kicker">Sweden · December 2026</p>
         <h1 className="statement">
-          <span className="statement-sans">The internship</span>
-          <span className="statement-serif"> that isn't really an internship.</span>
+          <span className="statement-sans">APL.</span>
+          <span className="statement-serif">
+            {" "}
+            Mandatory work experience — and you have to find it yourself.
+          </span>
         </h1>
         <p className="lede">I sent 170 emails looking for APL. Almost nobody said yes.</p>
 
@@ -141,30 +90,30 @@ function Home() {
 
         <h2>What this is, if you are not from here</h2>
         <p>
-          Gymnasium is the Swedish secondary school after ninth grade. It lasts three years. You
-          choose a track.
+          Gymnasium is the Swedish upper-secondary school, after ninth grade. It runs three years,
+          and students choose a track.
         </p>
         <p>
-          Some tracks are there to get you into university. Some are vocational. You learn a trade,
-          and you are supposed to spend real time at a workplace while you are still in school.
+          Some tracks prepare you for university. Others are vocational: you train for a trade and
+          spend part of your education at a real workplace.
         </p>
         <p>
-          I chose vocational IT. The other vocational programs I looked at do not pay much once you
-          leave. University would mean years of math, and years at a desk, for work I can teach
-          myself later if I need it. I wanted computers. So this is the track.
+          I'm in the vocational IT track. The other vocational programs I considered don't pay much
+          afterward, and university meant years of math for work I can learn on my own. I wanted to
+          work with computers, so this was the track.
         </p>
         <p>
-          APL is that workplace time. The letters stand for arbetsplatsförlagt lärande. It is
-          mandatory. It counts toward the program. It is weeks inside a company, not a tour.
+          APL is that workplace time. The acronym stands for arbetsplatsförlagt lärande. It's
+          mandatory and counts toward the program — weeks inside a company, not a tour.
         </p>
         <p>
-          It is not an internship in the American sense. Nobody is hiring you for the summer. You do
-          not get a title. The point is that the school credits the weeks.
+          It's not an internship in the American sense. You're not being hired for the summer and
+          you don't get a title. The point is that the school credits the weeks.
         </p>
         <p>
           My gymnasium is responsible for arranging APL, but in practice it only "recommends" that
-          I fix it myself — even though that is not actually possible. The weeks are still
-          required, so I asked the companies on my own.
+          I fix it myself — even though that is not actually possible. The weeks are still required,
+          so I asked the companies on my own.
         </p>
       </section>
 
@@ -172,23 +121,24 @@ function Home() {
       <section id="method" className="section">
         <p className="kicker">02 — Method</p>
         <h1 className="statement">
-          <span className="statement-sans">The experiment.</span>
-          <span className="statement-serif"> I did not have a list. I had an afternoon.</span>
+          <span className="statement-sans">The approach.</span>
+          <span className="statement-serif">
+            {" "}
+            No list existed, so I built one in an afternoon.
+          </span>
         </h1>
 
         <p>
-          Two hours went into one email. Where I am in school, without the life story. The projects I
-          actually build. Enough that a person could tell I was serious, and short enough that they
-          might finish it.
+          I spent about two hours on a single email: where I am in school, the projects I actually
+          build, and enough detail to show I was serious without being too long to read.
         </p>
         <p>
-          After that I collected addresses. Company sites, contact pages, the usual inboxes. I scraped
-          them. Then I used AI tools to deduplicate, and to throw out the ones that were the same
-          company twice.
+          Then I collected addresses — company sites, contact pages, the usual inboxes — and scraped
+          them. I used AI tools to deduplicate and drop companies that appeared twice.
         </p>
         <p>
-          The email itself was a plain professional template. I sent it from my school address, not a
-          private one. I wanted it to look like what it was.
+          The email itself was a plain, professional template. I sent it from my school address
+          rather than a personal one, so it read as what it was.
         </p>
 
         <ul className="days">
@@ -207,15 +157,15 @@ function Home() {
         </ul>
 
         <p>
-          I was asking about 2028. Spring, autumn, or both. About fifteen weeks across the last two
-          years of school. The weeks can be split. I said that. I also asked them to point me to
-          someone else if I had written the wrong desk.
+          I asked about 2028 — spring, autumn, or both — roughly fifteen weeks across the last two
+          years, which can be split. I said so, and asked each company to point me elsewhere if I'd
+          written the wrong person.
         </p>
-        <p>Most desks did not answer. Below is every company that did.</p>
+        <p>Most didn't answer. What follows is every company that did.</p>
       </section>
 
       {/* ── 03 REPLIES ── */}
-      <section id="replies" className="section section-wide">
+      <section id="replies" className="section">
         <p className="kicker">03 — The replies</p>
         <h1 className="statement">
           <span className="statement-sans">What came back.</span>
@@ -227,9 +177,9 @@ function Home() {
           rest of the {counts.sent} never answered.
         </p>
         <p>
-          Some sent a ticket robot first and a person later. I kept one card per company, and I used
-          the reply that actually said something. Where a reply named a town, I cut the town and left
-          […]. The Swedish is theirs. The English under it is mine.
+          Some replied with an automated ticket before a person wrote back. I kept one card per
+          company and quoted the reply that actually said something. Where a quote named a town, I
+          removed it and left […]. The Swedish is theirs; the English beneath is my translation.
         </p>
 
         <Tabs value={filter} onValueChange={(v) => setFilter(v as "all" | Category)}>
@@ -265,17 +215,23 @@ function Home() {
       </section>
 
       {/* ── 04 AUTOPSY ── */}
-      <section id="autopsy" className="section section-wide">
+      <section id="autopsy" className="section">
         <p className="kicker">04 — Autopsy</p>
         <h1 className="statement">
           <span className="statement-sans">Why this happens.</span>
-          <span className="statement-serif"> The school assumes the placements exist.</span>
+          <span className="statement-serif">
+            {" "}
+            The school assumes placements exist. The companies assume the school arranged them.
+          </span>
         </h1>
         <p className="lede">
           The companies assume the school already arranged it. Nobody is holding the list.
         </p>
 
-        <p>There is no shared calendar. There is no broker. There is no public page that says we can take one student in autumn 2028.</p>
+        <p>
+          There is no shared calendar, no broker, and no public page that says we can take one
+          student in autumn 2028.
+        </p>
         <p>
           If you start early, you get “too early.” If you wait, you get “already full.” I started
           early. I got both.
@@ -293,8 +249,8 @@ function Home() {
               Workplace learning is required on every vocational program. At least 15 weeks.
             </p>
             <blockquote>
-              Huvudmannen ansvarar för att skaffa platser för det arbetsplatsförlagda lärandet och för
-              att det arbetsplatsförlagda lärandet uppfyller kraven som finns för utbildningen.
+              Huvudmannen ansvarar för att skaffa platser för det arbetsplatsförlagda lärandet och
+              för att det arbetsplatsförlagda lärandet uppfyller kraven som finns för utbildningen.
             </blockquote>
             <p className="gloss">
               <span>In English. </span>
@@ -322,9 +278,8 @@ function Home() {
         </div>
 
         <p>
-          The rule says the weeks will happen, and that the school finds the place. The inbox says
-          the place is too soon, or already taken, or not a thing they do. There is no shared place
-          where those two sentences meet.
+          The rule says the weeks happen and the school finds the place. The inbox says the place is
+          too soon, already taken, or not something they do. Nothing connects the two.
         </p>
       </section>
 
@@ -333,44 +288,30 @@ function Home() {
         <p className="kicker">05 — The fix</p>
         <h1 className="statement">
           <span className="statement-sans">What would fix it.</span>
-          <span className="statement-serif"> Not a new program. A list that exists before anyone writes an email.</span>
+          <span className="statement-serif">
+            {" "}
+            Not a new program. A public list of capacity, published before anyone sends an email.
+          </span>
         </h1>
 
         <p>
-          A public registry of capacity for future years. Not a promise of a job. A number. We can
-          take two students in 2028. Write before this date.
+          A public registry of capacity for future years: not a job offer, just a number. "We can
+          take two students in 2028 — write before this date."
         </p>
         <p>
-          Big employers could publish that themselves. Clear numbers. Clear deadlines. A working
-          address. Not a store queue. Not a dead inbox. Not a ticket that says we have not forgotten
-          you, and then tells you not to reply.
+          Large employers could publish this themselves: clear numbers, clear deadlines, a working
+          address. Not a queue at a store, not a dead inbox, not a ticket that says we haven't
+          forgotten you and then tells you not to reply.
         </p>
-        <p>That is the whole mechanism. A calendar, and a door that a student can find without guessing.</p>
-
-        <h2>The doors I am keeping</h2>
-        <p>Five companies named a time. That was the useful thing. I will write again when they said to.</p>
-        <ul className="doors">
-          {DOORS.map((door) => (
-            <li key={door.id}>
-              <a href={`#${door.id}`}>{door.company}</a>
-              <span>{door.when}</span>
-            </li>
-          ))}
-        </ul>
+        <p>That's the entire fix: a calendar and a way to reach the right person without guessing.</p>
 
         <p>This is not a complaint. It is the data.</p>
         <p>
-          The companies that said contact us later did the useful thing. I will keep the doors left
-          open. The rest is public so the next person doesn't map it alone.
+          The companies that told me to come back later did the useful thing. I'll follow up when
+          they said to. The rest is here so the next student doesn't have to piece it together
+          alone.
         </p>
       </section>
-
-      <footer className="colophon">
-        <div className="colophon-inner">
-          <span>apl.libhax.tech</span>
-          <span>Catdrout Technologies AB</span>
-        </div>
-      </footer>
     </>
   );
 }

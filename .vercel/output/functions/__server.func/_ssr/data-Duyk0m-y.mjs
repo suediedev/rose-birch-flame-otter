@@ -1,30 +1,11 @@
 import { i as __toESM } from "../_runtime.mjs";
 import { a as require_jsx_runtime, o as require_react } from "../_libs/@radix-ui/react-collection+[...].mjs";
 import { t as NextChapter } from "./next-chapter-s29g1hU1.mjs";
-import { n as cn, t as Badge } from "./badge-CS_CRWTj.mjs";
-import { n as counts, r as replies, t as CATEGORY_LABEL } from "./replies-Dxy_FW4B.mjs";
-import { n as TabsList$1, r as TabsTrigger$1, t as Tabs$1 } from "../_libs/radix-ui__react-tabs.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/data-DqqXJMaq.js
+import { a as replies, i as counts, n as CATEGORY_LABEL, t as Badge } from "./replies-DVxyiEhZ.mjs";
+import { n as TabsList, r as TabsTrigger, t as Tabs } from "./tabs-BVqbCiyD.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/data-Duyk0m-y.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
-function Tabs({ className, ...props }) {
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Tabs$1, {
-		className: cn("tabs", className),
-		...props
-	});
-}
-function TabsList({ className, ...props }) {
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(TabsList$1, {
-		className: cn("tabs-list", className),
-		...props
-	});
-}
-function TabsTrigger({ className, ...props }) {
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(TabsTrigger$1, {
-		className: cn("tabs-trigger", className),
-		...props
-	});
-}
 var FILTERS = [
 	{
 		id: "all",
@@ -69,7 +50,16 @@ function DataPage() {
 				className: "kicker",
 				children: "03 — The replies"
 			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", { children: "What came back." }),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h1", {
+				className: "statement",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+					className: "statement-sans",
+					children: "What came back."
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+					className: "statement-serif",
+					children: " These are the companies that wrote."
+				})]
+			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
 				className: "lede",
 				children: [
@@ -89,7 +79,7 @@ function DataPage() {
 					" never answered."
 				]
 			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Some sent a ticket robot first and a person later. I kept one card per company, and I used the reply that actually said something. Where a reply named a town, I cut the town and left […]. The Swedish is theirs. The English under it is mine." }),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Some replied with an automated ticket before a person wrote back. I kept one card per company and quoted the reply that actually said something. Where a quote named a town, I removed it and left […]. The Swedish is theirs; the English beneath is my translation." }),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Tabs, {
 				value: filter,
 				onValueChange: (value) => setFilter(value),
