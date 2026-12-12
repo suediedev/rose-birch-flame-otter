@@ -1,0 +1,1 @@
+import{n as e,t}from"./index-DFuGccXM.js";var n=e();function r({to:e,children:r}){return(0,n.jsx)(`p`,{className:`next-chapter`,children:(0,n.jsx)(t,{to:e,children:r})})}export{r as t};

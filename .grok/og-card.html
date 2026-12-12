@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        background: #f3efe7;
+        color: #1c1915;
+      }
+      .sheet {
+        width: 1200px;
+        height: 630px;
+        position: relative;
+        background: #f3efe7;
+      }
+      .frame {
+        position: absolute;
+        inset: 28px 36px;
+        border: 1px solid #e3dcd2;
+        pointer-events: none;
+      }
+      .lockup {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 64px 120px 72px;
+      }
+      .mast {
+        font-family: "Liberation Sans", "Nimbus Sans", sans-serif;
+        font-weight: 400;
+        font-size: 15px;
+        letter-spacing: 0.16em;
+        line-height: 1;
+        color: #1c1915;
+      }
+      .rule {
+        width: 56px;
+        height: 1px;
+        background: #1c1915;
+        margin: 26px 0 30px;
+      }
+      h1 {
+        font-family: "Liberation Serif", "Nimbus Roman", "Times New Roman", serif;
+        font-weight: 400;
+        font-size: 78px;
+        line-height: 0.98;
+        letter-spacing: -0.02em;
+        color: #1c1915;
+      }
+      h1 em {
+        font-family: "Liberation Serif", "Nimbus Roman", "Times New Roman", serif;
+        font-style: italic;
+        font-weight: 400;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="sheet">
+      <div class="frame" aria-hidden="true"></div>
+      <div class="lockup">
+        <p class="mast">apl.libhax.tech · Catdrout Technologies AB</p>
+        <div class="rule" aria-hidden="true"></div>
+        <h1>The internship<br /><em>that isn't really</em><br />an internship.</h1>
+      </div>
+    </div>
+  </body>
+</html>

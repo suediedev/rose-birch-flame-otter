@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "The internship that isn't really an internship — apl.libhax.tech",
+      "hasCanvas": false,
+      "bodyTextLen": 1353,
+      "bodyTextHash": "91cd720951c63ee2d54a5c134dec16fc2ecb5b76f54cc188182ad82c4b68cc86",
+      "bodyTextPrefix": "apl.libhax.tech Catdrout Technologies AB 01 Start 02 Method 03 R",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "The internship that isn't really an internship — apl.libhax.tech",
+      "hasCanvas": false,
+      "bodyTextLen": 1316,
+      "bodyTextHash": "2e2652c6e710847879a56bd05bac89e7dfcd090c87b4cef91c30c0a4d40793a1",
+      "bodyTextPrefix": "apl.libhax.tech Catdrout Technologies AB 01 02 03 04 05 SWEDEN ·",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND NOTE: no custom public/og.jpg — the platform will serve the og.grok.me placeholder. Custom cards are the default for games of every kind (DOM board/word games included), whimsical apps, creative tools, and brand-forward pages — only plain utilities (converters, CRUD trackers, admin dashboards) keep the placeholder. If this app is not a plain utility, finish the brand-asset pass per /workspace/.grok/skills/og/SKILL.md."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
